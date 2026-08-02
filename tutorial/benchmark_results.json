@@ -1,0 +1,147 @@
+{
+  "primary_metric": "PR-AUC",
+  "test_rows": 678,
+  "results": [
+    {
+      "model": "TabFM Ensemble (CUDA)",
+      "cv_pr_auc": null,
+      "pr_auc": 0.3193848591544518,
+      "roc_auc": 0.7012867647058824,
+      "brier": 0.12333678283000483,
+      "threshold": 0.12499999999999999,
+      "precision_at_0_5": 0.0,
+      "recall_at_0_5": 0.0,
+      "f1_at_0_5": 0.0,
+      "precision_at_f2": 0.3223684210526316,
+      "recall_at_f2": 0.4803921568627451,
+      "f2_at_f2": 0.4375,
+      "best_params": {
+        "preset": "TabFMClassifier.ensemble",
+        "n_estimators": 32,
+        "max_num_rows": 100,
+        "enable_nnls": false
+      },
+      "pr_auc_ci95": [
+        0.24530118325641473,
+        0.4123007908343518
+      ],
+      "roc_auc_ci95": [
+        0.6445254136398282,
+        0.7534270692649045
+      ]
+    },
+    {
+      "model": "Logistic Regression",
+      "pr_auc": 0.31849480367203,
+      "roc_auc": 0.7091333061002179,
+      "brier": 0.11820138151632444,
+      "threshold": 0.12,
+      "precision_at_0_5": 0.6666666666666666,
+      "recall_at_0_5": 0.0392156862745098,
+      "f1_at_0_5": 0.07407407407407407,
+      "precision_at_f2": 0.24503311258278146,
+      "recall_at_f2": 0.7254901960784313,
+      "f2_at_f2": 0.5211267605633803,
+      "pr_auc_ci95": [
+        0.24395144592296047,
+        0.40879883034459963
+      ],
+      "roc_auc_ci95": [
+        0.65109946795016,
+        0.7645208562307009
+      ],
+      "cv_pr_auc": 0.35282905407351045,
+      "best_params": {
+        "model__C": 0.01,
+        "model__class_weight": null
+      }
+    },
+    {
+      "model": "CatBoost",
+      "pr_auc": 0.281971683515969,
+      "roc_auc": 0.6748876633986928,
+      "brier": 0.12117103792485409,
+      "threshold": 0.08499999999999999,
+      "precision_at_0_5": 0.0,
+      "recall_at_0_5": 0.0,
+      "f1_at_0_5": 0.0,
+      "precision_at_f2": 0.18388429752066116,
+      "recall_at_f2": 0.8725490196078431,
+      "f2_at_f2": 0.49887892376681614,
+      "pr_auc_ci95": [
+        0.21380619455175148,
+        0.36877234216086024
+      ],
+      "roc_auc_ci95": [
+        0.615673525550341,
+        0.7289199759404542
+      ],
+      "cv_pr_auc": 0.30963100599881094,
+      "best_params": {
+        "model__random_strength": 1.0,
+        "model__l2_leaf_reg": 7,
+        "model__depth": 4,
+        "model__bagging_temperature": 0.5
+      }
+    },
+    {
+      "model": "XGBoost",
+      "pr_auc": 0.27571554341655613,
+      "roc_auc": 0.677934368191721,
+      "brier": 0.12115079507501891,
+      "threshold": 0.08,
+      "precision_at_0_5": 0.0,
+      "recall_at_0_5": 0.0,
+      "f1_at_0_5": 0.0,
+      "precision_at_f2": 0.18526315789473685,
+      "recall_at_f2": 0.8627450980392157,
+      "f2_at_f2": 0.4983012457531144,
+      "pr_auc_ci95": [
+        0.20841865647236527,
+        0.36539712942831337
+      ],
+      "roc_auc_ci95": [
+        0.6207986544435607,
+        0.7325938502863162
+      ],
+      "cv_pr_auc": 0.33920052939996304,
+      "best_params": {
+        "model__subsample": 0.65,
+        "model__reg_lambda": 3,
+        "model__reg_alpha": 0.01,
+        "model__min_child_weight": 6,
+        "model__max_depth": 2,
+        "model__colsample_bytree": 1.0
+      }
+    },
+    {
+      "model": "Random Forest",
+      "pr_auc": 0.26667935321057923,
+      "roc_auc": 0.6809640522875817,
+      "brier": 0.12143683834704315,
+      "threshold": 0.09,
+      "precision_at_0_5": 0.0,
+      "recall_at_0_5": 0.0,
+      "f1_at_0_5": 0.0,
+      "precision_at_f2": 0.2033096926713948,
+      "recall_at_f2": 0.8431372549019608,
+      "f2_at_f2": 0.5174488567990373,
+      "pr_auc_ci95": [
+        0.20635279568308387,
+        0.354757384412005
+      ],
+      "roc_auc_ci95": [
+        0.6248574323617061,
+        0.736043309068487
+      ],
+      "cv_pr_auc": 0.3340425519211913,
+      "best_params": {
+        "model__n_estimators": 400,
+        "model__min_samples_leaf": 1,
+        "model__max_features": "sqrt",
+        "model__max_depth": 4
+      }
+    }
+  ],
+  "tabfm_status": "completed: TabFMClassifier.ensemble on CUDA"
+}
